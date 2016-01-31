@@ -1,3 +1,5 @@
+# GET /recent.json
+
 ## Description
 Get recent 20 (at most) LGTM image URLs recenlty generated.
 
