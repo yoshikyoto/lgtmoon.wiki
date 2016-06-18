@@ -1,15 +1,22 @@
 # GET /recent.json
 
-## Description
-Get recent 20 (at most) LGTM image URLs recenlty generated.
+## 説明
 
-## Sample Request
+最近生成されたLGTM画像のURLを、新しいものから20件取得します
+
+## サンプルリクエスト
 
 ```
 http://lgtmoon.herokuapp.com/recent.json
 ```
 
-## Sample Response
+## curl
+
+```
+curl http://lgtmoon.herokuapp.com/recent.json -X GET -H "content-type: application/json"
+```
+
+## サンプルレスポンス
 
 ```
 {
