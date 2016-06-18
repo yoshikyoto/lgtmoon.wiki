@@ -4,6 +4,10 @@
 
 最近生成されたLGTM画像のURLを、新しいものから20件取得します
 
+## リクエストパラメータ
+
+なし
+
 ## サンプルリクエスト
 
 ```
@@ -13,7 +17,7 @@ http://lgtmoon.herokuapp.com/recent.json
 ## curl
 
 ```
-curl http://lgtmoon.herokuapp.com/recent.json -X GET -H "content-type: application/json"
+curl 'http://lgtmoon.herokuapp.com/recent.json' -X GET -H 'content-type: application/json'
 ```
 
 ## サンプルレスポンス
