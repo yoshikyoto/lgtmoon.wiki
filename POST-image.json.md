@@ -1,22 +1,32 @@
 # POST /image.json
 
-## Description
+## 説明
 
-Generate LGTM image from url.
+画像のURLを渡すことで、その画像からLGTMを生成します。
 
-## Sample Request
+## パラメータ
+
+|パラメータ|必須？|説明|
+|:--|:--|:--|
+|url|Y|LGTM画像を生成する元画像のURL|
+
+## サンプルリクエスト
+
+URL
 
 ```
 http://lgtmoon.herokuapp.com/image.json
 ```
 
+Body
+
 ```
 {"url": "http://splatoon.nintendo.com/assets/icons/share_icon.jpg"}
 ```
 
-## Sample Response 
+## サンプルレスポンス 
 
-Return URL for generating LGTM image.
+生成予定のLGTM画像のURLが返ってきます。
 
 ```
 {"url":"http://lgtmoon.herokuapp.com/images/1291"}
