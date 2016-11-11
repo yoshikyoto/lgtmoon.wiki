@@ -55,3 +55,5 @@ $ cp conf/application.conf.sample conf/application.conf
 ```
 $ ./activator run
 ```
+
+http://localhost:9000/
