@@ -41,7 +41,7 @@ $ createdb lgtmoon -O postgres
 テーブルの作成
 
 ```
-$ psql lgtmoon < sql/create.sql
+$ psql -U postgres lgtmoon < sql/create.sql
 ```
 
 # configの準備
