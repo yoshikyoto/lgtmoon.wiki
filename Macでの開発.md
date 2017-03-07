@@ -16,6 +16,12 @@ $ postgres -D /usr/local/var/postgres9.5.3 &
 $ pg_ctl -D /usr/local/var/postgres9.5.3 start
 ```
 
+ログイン方法
+
+```
+
+```
+
 停止方法は
 
 ```
