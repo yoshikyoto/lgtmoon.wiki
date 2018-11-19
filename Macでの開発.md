@@ -4,6 +4,12 @@ TODO
 
 # PostgreSQL周りの設定
 
+インストールされているか確認
+
+```
+ls /usr/local/var/postgres*
+```
+
 PostgreSQLのインストールと起動
 
 ```
