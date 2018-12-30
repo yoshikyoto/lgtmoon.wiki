@@ -28,10 +28,16 @@ $ pg_ctl -D /usr/local/var/postgres9.5.3 start
 
 ```
 
-停止方法は
+停止方法
 
 ```
 $ pg_ctl -D /usr/local/var/postgres9.5.3 stop
+```
+
+データベース一覧確認
+
+```
+psql -l
 ```
 
 ユーザーの作成(postgresユーザーを作るとします)
