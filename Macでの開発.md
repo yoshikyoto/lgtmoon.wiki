@@ -75,3 +75,38 @@ $ ./activator run
 ```
 
 http://localhost:9000/
+
+# Heroku
+
+Heroku CLI のインストール
+
+ログイン
+
+```
+heroku login
+```
+
+リモートリポジトリの追加
+
+```
+heroku git:remote -a lgtmoon
+# 確認
+git remote -v
+# heroku が追加されている
+```
+
+deployブランチの準備
+
+```
+git checkout master
+git pull origin master
+git checkout -b deploy
+git pull heroku master
+```
+
+deployブランチをデプロイしてみる（慎重にやること）
+
+```
+git push heroku deploy:master
+```
+
