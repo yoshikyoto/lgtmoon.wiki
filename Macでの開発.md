@@ -76,6 +76,12 @@ $ ./activator run
 
 http://localhost:9000/
 
+# Httpsでの起動
+
+```
+./activator run -Dhttp.port=disabled -Dhttps.port=9443
+```
+
 # Heroku
 
 Heroku CLI のインストール
