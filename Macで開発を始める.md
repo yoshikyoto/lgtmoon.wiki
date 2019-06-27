@@ -1,6 +1,27 @@
-# Scalaのインストール
+# Java 8 のインストール
+
+```
+brew cask install adoptopenjdk
+```
+
+# Scala/sbtのインストール
+
+```
+brew install sbt
+```
 
 TODO
+
+```
+git clone git@github.com:yoshikyoto/lgtmoon.git
+cd lgtmoon
+```
+
+# 参考ページ
+
+* Mac OSXのBrewでscala環境インストール - Qiita
+  * https://qiita.com/umeneri/items/666ff425a11b3dc2022b
+
 
 # PostgreSQL周りの設定
 
