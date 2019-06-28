@@ -1,6 +1,6 @@
 # Java 8 のインストール
 
-Java 8 出ないとダメなので注意
+Java 8 でないとダメなので注意
 
 ```
 brew cask install adoptopenjdk8
@@ -15,11 +15,15 @@ brew install homebrew/cask-versions/adoptopenjdk8
 brew install sbt
 ```
 
-TODO
+# ImageMagickのインストール
 
 ```
-git clone git@github.com:yoshikyoto/lgtmoon.git
-cd lgtmoon
+https://localhost:9000/images/2
+```
+# 起動
+
+```
+sbt run
 ```
 
 # 参考ページ
