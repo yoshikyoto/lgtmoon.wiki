@@ -1,8 +1,13 @@
 # Java 8 のインストール
 
+Java 8 出ないとダメなので注意
+
 ```
-brew cask install adoptopenjdk
+brew cask install adoptopenjdk8
+brew install homebrew/cask-versions/adoptopenjdk8
 ```
+
+* https://qiita.com/thankkingdom/items/044df23bc66a2ca67810
 
 # Scala/sbtのインストール
 
