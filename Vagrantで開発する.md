@@ -61,3 +61,63 @@ ii  tzdata-java                             2019a-0ubuntu0.14.04                
 分かりづらいので、 java8のboxをベースとして作成することを考える
 
 * https://app.vagrantup.com/canimus/boxes/ubuntu-java8
+
+このboxをもとにインストールスクリプトを動かして、lgtmoonを動かそうとしたところ
+
+vagrant@vagrant-ubuntu-trusty-64:~/lgtmoon$ scala -version
+Scala code runner version 2.9.2 -- Copyright 2002-2011, LAMP/EPFL
+vagrant@vagrant-ubuntu-trusty-64:~/lgtmoon$ sbt
+Getting org.scala-sbt sbt 0.13.11 ...
+
+:: problems summary ::
+:::: WARNINGS
+                module not found: org.scala-sbt#sbt;0.13.11
+
+        ==== local: tried
+
+          /home/vagrant/.ivy2/local/org.scala-sbt/sbt/0.13.11/ivys/ivy.xml
+
+          -- artifact org.scala-sbt#sbt;0.13.11!sbt.jar:
+
+          /home/vagrant/.ivy2/local/org.scala-sbt/sbt/0.13.11/jars/sbt.jar
+
+        ==== Maven Central: tried
+
+          https://repo1.maven.org/maven2/org/scala-sbt/sbt/0.13.11/sbt-0.13.11.pom
+
+          -- artifact org.scala-sbt#sbt;0.13.11!sbt.jar:
+
+          https://repo1.maven.org/maven2/org/scala-sbt/sbt/0.13.11/sbt-0.13.11.jar
+
+        ==== typesafe-ivy-releases: tried
+
+          https://repo.typesafe.com/typesafe/ivy-releases/org.scala-sbt/sbt/0.13.11/ivys/ivy.xml
+
+        ==== sbt-ivy-snapshots: tried
+
+          https://repo.scala-sbt.org/scalasbt/ivy-snapshots/org.scala-sbt/sbt/0.13.11/ivys/ivy.xml
+
+                ::::::::::::::::::::::::::::::::::::::::::::::
+
+                ::          UNRESOLVED DEPENDENCIES         ::
+
+                ::::::::::::::::::::::::::::::::::::::::::::::
+
+                :: org.scala-sbt#sbt;0.13.11: not found
+
+                ::::::::::::::::::::::::::::::::::::::::::::::
+
+
+:::: ERRORS
+        Server access Error: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target url=https://repo.typesafe.com/typesafe/ivy-releases/org.scala-sbt/sbt/0.13.11/ivys/ivy.xml
+
+        Server access Error: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target url=https://repo.scala-sbt.org/scalasbt/ivy-snapshots/org.scala-sbt/sbt/0.13.11/ivys/ivy.xml
+
+
+:: USE VERBOSE OR DEBUG MESSAGE LEVEL FOR MORE DETAILS
+unresolved dependency: org.scala-sbt#sbt;0.13.11: not found
+Error during sbt execution: Error retrieving required libraries
+  (see /home/vagrant/.sbt/boot/update.log for complete log)
+Error: Could not retrieve sbt 0.13.11
+```
+
