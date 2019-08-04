@@ -7,8 +7,4 @@
 ImageMagickを使う（Windows編） - Qiita
 https://qiita.com/iwase10moya/items/3a55ac29d5e7bab1dc67
 
-インストールの設定でパス通すようにして conf にこれを追加。
-
-```
-imagemagick.dir = "C:/Program Files/ImageMagick-7.0.8-Q16"
-```
+`ImageMagick-7.0.8-58-portable-Q16-x64.zip` をダウンロード・解凍し、そのPATHを `application.conf` の `imagemagick.dir` に設定する。
