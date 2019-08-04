@@ -64,6 +64,7 @@ ii  tzdata-java                             2019a-0ubuntu0.14.04                
 
 このboxをもとにインストールスクリプトを動かして、lgtmoonを動かそうとしたところ
 
+```
 vagrant@vagrant-ubuntu-trusty-64:~/lgtmoon$ scala -version
 Scala code runner version 2.9.2 -- Copyright 2002-2011, LAMP/EPFL
 vagrant@vagrant-ubuntu-trusty-64:~/lgtmoon$ sbt
