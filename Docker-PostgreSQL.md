@@ -24,3 +24,9 @@ insert
 ```sql
 insert into image(content_type, status, bin) values('', 1, '');
 ```
+
+コネクション数を見る
+
+```sql
+SELECT * FROM pg_stat_activity;
+```
